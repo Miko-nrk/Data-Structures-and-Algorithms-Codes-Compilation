@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Array.java/Array.java.iml" filepath="$PROJECT_DIR$/Array.java/Array.java.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/DSA 2nd Sem.iml" filepath="$PROJECT_DIR$/.idea/DSA 2nd Sem.iml" />
+      <module fileurl="file://$PROJECT_DIR$/OperationArray/OperationArray.iml" filepath="$PROJECT_DIR$/OperationArray/OperationArray.iml" />
+      <module fileurl="file://$PROJECT_DIR$/OperationArray.java/OperationArray.java.iml" filepath="$PROJECT_DIR$/OperationArray.java/OperationArray.java.iml" />
+      <module fileurl="file://$PROJECT_DIR$/OperationArray/untitled/untitled.iml" filepath="$PROJECT_DIR$/OperationArray/untitled/untitled.iml" />
+    </modules>
+  </component>
+</project>
